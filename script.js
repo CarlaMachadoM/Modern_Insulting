@@ -123,7 +123,7 @@ function renderHistory() {
   if (!history.length) {
     const empty = document.createElement("li");
     empty.className = "empty";
-    empty.textContent = "Your last insults will appear here: ";
+    empty.textContent = "Your last insults will appear here";
     historyEl.appendChild(empty);
     return;
   }
