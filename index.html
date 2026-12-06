@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Insult Generator</title>
+ <link rel="icon" href="./aaaa.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand">
+        <div class="logo">☠</div>
+        <div class="brand-name">MODERN INSULT GENERATOR</div>
+      </div>
+      <div class="status">SYSTEM ONLINE</div>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow">A public service nobody asked for</div>
+      
+      
+    </section>
+
+    <section class="generator" aria-live="polite">
+   
+     <div class="result" id="result">Your insult awaits...</div>
+      <div class="actions">
+        <button class="btn primary" id="generate">↻ &nbsp; GENERATE INSULT</button>
+        <button class="btn secondary" id="copy">▢ &nbsp; COPY</button>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="stat-label">Possible combinations</div><div class="stat-value" id="total">—</div></div>
+        <div class="stat"><div class="stat-label">Insults generated</div><div class="stat-value" id="generated">0</div></div>
+      </div>
+    </section>
+
+    <section class="lower">
+      <div class="card">
+        <div class="card-head"><h2>Recent masterpieces: </h2><button class="small-btn" id="clear">CLEAR</button></div>
+        <ul class="history" id="history"><li class="empty">Your last insults will appear here: </li></ul>
+      </div>
+     
+    </section>
+    
+  </main>
+  <div class="toast" id="toast">Copied</div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
