@@ -1,6 +1,6 @@
 
 const column1 = [
-  "unfrosted", "unsalted", "unseasoned", "unbuttered", "inbred",
+  "unfrosted", "unsalted", "unbuttered", "inbred",
   "untoasted", "unfiltered", "unplugged", "uncharged",
   "half-defrosted", "half-inflated", "half-assembled",
   "underbaked", "overboiled", "overcooked",
